@@ -16,7 +16,7 @@ export const mockData = {
         {
           "id": "site-1762217788846",
           "name": "后台",
-          "url": "https://nav.883889.xyz/admin",
+          "url": "https://nav2.883889.xyz/admin",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/nav.883889.xyz"
         },
